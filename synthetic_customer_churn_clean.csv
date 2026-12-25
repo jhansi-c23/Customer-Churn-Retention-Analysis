@@ -1,0 +1,21 @@
+CustomerID,Gender,SeniorCitizen,TenureMonths,InternetService,Contract,MonthlyCharges,TotalCharges,Churn
+SYN-0001,Female,0,2,DSL,Month-to-month,29.85,59.7,Yes
+SYN-0002,Male,0,24,Fiber optic,One year,79.2,1900.8,No
+SYN-0003,Female,1,48,DSL,Two year,65.5,3144.0,No
+SYN-0004,Male,0,5,Fiber optic,Month-to-month,94.1,470.5,Yes
+SYN-0005,Female,0,36,No,One year,20.15,725.4,No
+SYN-0006,Male,1,1,Fiber optic,Month-to-month,89.9,89.9,Yes
+SYN-0007,Female,0,60,DSL,Two year,55.75,3345.0,No
+SYN-0008,Male,0,12,Fiber optic,Month-to-month,85.3,1023.6,Yes
+SYN-0009,Female,0,18,DSL,One year,49.95,899.1,No
+SYN-0010,Male,0,42,Fiber optic,Two year,92.4,3880.8,No
+SYN-0011,Female,1,3,DSL,Month-to-month,60.25,180.75,Yes
+SYN-0012,Male,0,30,No,One year,20.0,600.0,No
+SYN-0013,Female,0,9,Fiber optic,Month-to-month,98.1,882.9,Yes
+SYN-0014,Male,0,55,DSL,Two year,58.6,3223.0,No
+SYN-0015,Female,0,15,Fiber optic,One year,76.8,1152.0,No
+SYN-0016,Male,1,7,DSL,Month-to-month,63.4,443.8,Yes
+SYN-0017,Female,0,27,No,Two year,19.75,533.25,No
+SYN-0018,Male,0,4,Fiber optic,Month-to-month,87.65,350.6,Yes
+SYN-0019,Female,0,50,DSL,One year,54.3,2715.0,No
+SYN-0020,Male,0,33,Fiber optic,Two year,90.15,2974.95,No
